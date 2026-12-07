@@ -491,12 +491,6 @@ IIIT Vadodara
 Gandhinagar, India  
 202451033@iiitvadodara.ac.in
 
-**Dhruv Garg**  
-Department of Computer Science  
-IIIT Vadodara  
-Gandhinagar, India  
-202451054@iiitvadodara.ac.in
-
 ---
 
 ## Acknowledgment
